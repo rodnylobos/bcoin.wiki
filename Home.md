@@ -1,6 +1,6 @@
 ##### Welcome to the bcoin wiki!
 
-![Ethereum Icon](http://vincentwebb.com/content/images/2016/Mar/ETHEREUM-ICON_Black.png)
+![Ethereum Icon](http://www.etherfaucet.net/images/ether_logo_small.png)
 
 # Introduction
 
