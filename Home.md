@@ -1,7 +1,6 @@
 ##### Welcome to the bcoin wiki!
 
-![Ethereum logo](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwipmrSEiZnNAhWHix4KHfXbArQQjRwIBw&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEthereum&bvm=bv.124088155,d.dmo&psig=AFQjCNEPQwU67tM2Csjj31jPYJ5ValUJ1w&ust=1465497301210277)
-
+![Ethereum logo](https://upload.wikimedia.org/wikipedia/commons/b/b7/ETHEREUM-YOUTUBE-PROFILE-PIC.png)
 # Introduction
 
 ##Crypto-currencies like the Bitcoin have placed Blockchain technology firmly on the map of important technologies to come. While it is still considered a new technology by the mainstream, it has been around for several years.
