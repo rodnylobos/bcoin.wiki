@@ -1,6 +1,6 @@
 ##Index
 
-* CH1
+* Introduction CH1
 * Getting Started
 * Initial Setup
 * Creating a node through command line
