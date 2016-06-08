@@ -3,7 +3,7 @@ Welcome to the bcoin wiki!
 
 # Introduction
 
-Crypto-currencies like the Bitcoin have placed Blockchain technology firmly on the map of important technologies to come. While it is still considered a new technology by the mainstream, it has been around for several years.
+##Crypto-currencies like the Bitcoin have placed Blockchain technology firmly on the map of important technologies to come. While it is still considered a new technology by the mainstream, it has been around for several years.
 
 Since then, there have been many variants. One of the most innovative projects that is gaining traction is the open source Ethereum project, founded by Vitalik Buterin: `https://github.com/ethereum/`
 
