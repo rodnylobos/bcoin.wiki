@@ -18,3 +18,6 @@ While the exercises in this section are run locally and not on the actual Ethere
 **Gas:** Gas is the internal pricing used for running transaction or contracts in Ethereum.
 `https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/`
 **Genesis.json:** the initial block in a blockchain.
+
+
+
