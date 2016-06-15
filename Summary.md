@@ -11,4 +11,6 @@ In the next section we will begin to look at contracts in the Solidity language 
 
 continue to interface with the Ethereum protocol using Geth.
 
-[End of Getting Started Section]
+
+
+\**[End of Getting Started Section]**
