@@ -1,7 +1,5 @@
 ##### Welcome to the bcoin wiki!
 
-![Ethereum Icon](http://www.etherfaucet.net/images/ether_logo_small.png)
-
 # Introduction
 
 ##Crypto-currencies like the Bitcoin have placed Blockchain technology firmly on the map of important technologies to come. While it is still considered a new technology by the mainstream, it has been around for several years.
