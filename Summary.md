@@ -10,7 +10,3 @@ accounts, and transferred funds. In order to for the fund transfers to occur we 
 In the next section we will begin to look at contracts in the Solidity language and 
 
 continue to interface with the Ethereum protocol using Geth.
-
-
-
-\**[End of Getting Started Section]**
