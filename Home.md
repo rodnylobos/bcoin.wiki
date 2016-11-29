@@ -9,5 +9,3 @@ Since then, there have been many variants. One of the most innovative projects t
 Ethereum brings the ability to create programmable transactions or ‘smart contracts’. While smart contracts are not a new idea, cryptocurrencies like the Bitcoin were not designed to create complex program logic, it has no access to storage or concepts of state. Often, ideas for smart contracts over existing crypto-currency networks have relied on creative work-arounds. Ethereum was developed first and foremost with smart contracts in mind. `https://www.quora.com/What-should-everyone-know-about-Ethereum`
 
 As Ethereum is evolving, so is the documentation which is sometimes missing or difficult to find. Often the answers are found in different sites and forums. We created this document to summarize our findings in one place.
-
-In time, we hope that this document will help anyone new to the blockchain reach a level of competence and eventually come up with their own innovative smart contracts, which will benefit everyone. 
